@@ -1,0 +1,6 @@
+[
+  { "account_id": "A100", "type": "deposit", "amount": 500 },
+  { "account_id": "A100", "type": "withdrawal", "amount": 200 },
+  { "account_id": "A200", "type": "deposit", "amount": 1000 },
+  { "account_id": "A100", "type": "deposit", "amount": 300 }
+]
